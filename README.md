@@ -1,16 +1,9 @@
-<h1 align="center">Hi, I'm <strong>Mainul's Sandbox</strong> 👋</h1>
-<p align="center"><i>Independent developer from Bangladesh 🇧🇩 — Python automation, Telegram bots & web tools</i></p>
-
 <p align="center">
-  <img src="https://i.ibb.co/gLk5vdfY/Picsart-25-04-03-17-15-54-276.jpg" width="160" />
+  <img src="assets/banner.svg" alt="Hi, I'm Mainul - Developer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+bots+%26+web+tools+with+Python;Termux%2FLinux+automation+enthusiast;Welcome+to+my+GitHub+profile!" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://mainulssandbox.vercel.app"><img src="https://img.shields.io/badge/Website-mainulssandbox.vercel.app-00F7FF?style=flat-square&logo=vercel&logoColor=white" alt="website" /></a>
+  <img src="assets/ascii-portrait.png" alt="Mainul ASCII art portrait" width="300" />
 </p>
 
 ---
