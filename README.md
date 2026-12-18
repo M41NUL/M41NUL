@@ -6,9 +6,8 @@
   <img src="https://komarev.com/ghpvc/?username=M41NUL&label=Views&color=111111&labelColor=555555&style=flat-square" alt="Views" />
   <a href="https://github.com/M41NUL?tab=followers"><img src="https://img.shields.io/github/followers/M41NUL?label=Followers&style=flat-square&color=111111&labelColor=555555" alt="Followers" /></a>
   <!--START_SECTION:repocount-->
-<a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repos-102-111111?style=flat-square&labelColor=555555" alt="Repos" /></a>
-  <a href="https://github.com/M41NUL?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Stars-557-111111?style=flat-square&labelColor=555555" alt="Stars" /></a>
-<!--END_SECTION:repocount-->
+  <a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repos-0-111111?style=flat-square&labelColor=555555" alt="Public Repositories" /></a>
+  <!--END_SECTION:repocount-->
 </p>
 
 <p align="center">
@@ -55,34 +54,16 @@ I like turning small ideas into fast, simple tools that people actually use, and
 ## Pinned Projects
 
 <!--START_SECTION:projects-->
-<p align="left">
-<a href="https://github.com/M41NUL/termux-theme-changer"><img alt="termux-theme-changer" src="assets/generated/card-termux-theme-changer-31aca87b.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/CONTROL-PANEL"><img alt="CONTROL-PANEL" src="assets/generated/card-CONTROL-PANEL-dda4033b.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-5a41132c.svg" width="360" /></a>
-</p>
 <!--END_SECTION:projects-->
 
 ## Latest Releases
 
 <!--START_SECTION:releases-->
-<p align="left">
-<a href="https://github.com/M41NUL/MusicStudio/releases/tag/v1.0.2"><img alt="MusicStudio v1.0.2" src="assets/generated/rel-MusicStudio-v1.0.2-c5e50649.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/NetMonitor/releases/tag/v1.0.0"><img alt="NetMonitor v1.0.0" src="assets/generated/rel-NetMonitor-v1.0.0-85ab1c65.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/termux-theme-changer/releases/tag/V2.0.0"><img alt="termux-theme-changer V2.0.0" src="assets/generated/rel-termux-theme-changer-V2.0.0-7cb8b671.svg" width="360" /></a>
-</p>
 <!--END_SECTION:releases-->
 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-<p align="left">
-<a href="https://github.com/M41NUL/MusicStudio/commit/4da8c2bacd827f5757960f38b6a176f739140f61"><img alt="Update index.html" src="assets/generated/act-MusicStudio-2026-12-14-45123b59.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio/commit/000fdf70269980132384d17bbc8c5ee1a00b1928"><img alt="Update index.html" src="assets/generated/act-MusicStudio-2026-12-11-a82e0b75.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio/commit/93220ce7a6ac264870f661cacbeddcd63511f1db"><img alt="Update releases.js" src="assets/generated/act-MusicStudio-2026-12-11-ee34856c.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/Sora/commit/dc1449a06ba46e3b09c7be9d3b522338ed76b034"><img alt="Upload via GIT PUSH" src="assets/generated/act-Sora-2026-12-08-f7dd7721.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/Sora/commit/9d684e7154641b417501e8fd2674a483131ea77e"><img alt="Initial commit" src="assets/generated/act-Sora-2026-12-08-839f9a18.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/musicstudio-legal/commit/8eda53b314f3d2ca744213db5846d425705d7a25"><img alt="Upload via GIT PUSH" src="assets/generated/act-musicstudio-legal-2026-12-05-fac63fa3.svg" width="360" /></a>
-</p>
 <!--END_SECTION:activity-->
 
 ## Contribution Activity
@@ -94,7 +75,7 @@ I like turning small ideas into fast, simple tools that people actually use, and
 ## Connect
 
 <p align="center">
-  <a href="https://mainulssandbox.vercel.app"><img src="https://img.shields.io/badge/-Website-0d1117?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Website" /></a> <a href="https://t.me/mdmainulislaminfo"><img src="https://img.shields.io/badge/-Telegram-0d1117?style=flat-square&logo=telegram&logoColor=2CA5E0" alt="Telegram" /></a> <a href="https://wa.me/8801308850528"><img src="https://img.shields.io/badge/-WhatsApp-0d1117?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /></a> <a href="https://www.facebook.com/MainulsSandbox"><img src="https://img.shields.io/badge/-Facebook-0d1117?style=flat-square&logo=facebook&logoColor=1877F2" alt="Facebook" /></a> <a href="https://x.com/MainulsSandbox"><img src="https://img.shields.io/badge/-X-0d1117?style=flat-square&logo=x&logoColor=FFFFFF" alt="X" /></a> <a href="https://www.instagram.com/_whos_mainul"><img src="https://img.shields.io/badge/-Instagram-0d1117?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a> <a href="https://www.tiktok.com/@_whos_mainul"><img src="https://img.shields.io/badge/-TikTok-0d1117?style=flat-square&logo=tiktok&logoColor=FFFFFF" alt="TikTok" /></a> <a href="https://github.com/M41NUL"><img src="https://img.shields.io/badge/-GitHub-0d1117?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a> <a href="mailto:githubmainul@gmail.com"><img src="https://img.shields.io/badge/-Gmail-0d1117?style=flat-square&logo=gmail&logoColor=D14836" alt="Gmail" /></a>
+  <a href="https://mainulssandbox.vercel.app"><img alt="Website" src="assets/cards/connect-website.svg" /></a> <a href="https://t.me/mdmainulislaminfo"><img alt="Telegram" src="assets/cards/connect-telegram.svg" /></a> <a href="https://wa.me/8801308850528"><img alt="WhatsApp" src="assets/cards/connect-whatsapp.svg" /></a> <a href="https://www.facebook.com/MainulsSandbox"><img alt="Facebook" src="assets/cards/connect-facebook.svg" /></a> <a href="https://x.com/MainulsSandbox"><img alt="X" src="assets/cards/connect-x.svg" /></a> <a href="https://www.instagram.com/_whos_mainul"><img alt="Instagram" src="assets/cards/connect-instagram.svg" /></a> <a href="https://www.tiktok.com/@_whos_mainul"><img alt="TikTok" src="assets/cards/connect-tiktok.svg" /></a> <a href="https://github.com/M41NUL"><img alt="GitHub" src="assets/cards/connect-github.svg" /></a> <a href="mailto:githubmainul@gmail.com"><img alt="Gmail" src="assets/cards/connect-gmail.svg" /></a>
 </p>
 
 ---

@@ -118,6 +118,18 @@ STACK_ROWS = [
     ],
 ]
 
+CONNECT = [
+    ("website", "Website", "https://mainulssandbox.vercel.app", "vercel", WHITE),
+    ("telegram", "Telegram", "https://t.me/mdmainulislaminfo", "telegram", "#2CA5E0"),
+    ("whatsapp", "WhatsApp", "https://wa.me/8801308850528", "whatsapp", "#25D366"),
+    ("facebook", "Facebook", "https://www.facebook.com/MainulsSandbox", "facebook", "#1877F2"),
+    ("x", "X", "https://x.com/MainulsSandbox", "x", WHITE),
+    ("instagram", "Instagram", "https://www.instagram.com/_whos_mainul", "instagram", "#E4405F"),
+    ("tiktok", "TikTok", "https://www.tiktok.com/@_whos_mainul", "tiktok", WHITE),
+    ("github", "GitHub", "https://github.com/M41NUL", "github", WHITE),
+    ("gmail", "Gmail", "mailto:githubmainul@gmail.com", "gmail", "#D14836"),
+]
+
 esc = lambda s: html.escape(s, quote=True)
 _cache = {}
 
@@ -213,6 +225,18 @@ def save(name, title, parts, w, h):
         f.write(frame(w, h, "\n".join(parts), title))
 
 
+def connect_chip(label, icon, color):
+    h = 30
+    w = int(len(label) * 7.9) + 50
+    parts = [
+        f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="15" fill="{CHIP_BG}" stroke="{BORDER}"/>',
+        icon_el(icon, 12, 7, 16, color),
+        f'<text x="35" y="20" font-size="13" fill="{TEXT}">{esc(label)}</text>',
+    ]
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="{FONT}">\n'
+            f'<title>{esc(label)}</title>\n' + "\n".join(parts) + "\n</svg>\n")
+
+
 def main():
     b, h = layout_bullets("Work", WORK)
     a = layout_info("Profile", PROFILE, h)
@@ -222,6 +246,9 @@ def main():
         for n, t, w, techs in row:
             parts, h2 = layout_chips(t, techs, w)
             save(n, t, parts, w, h2)
+    for key, label, _, icon, color in CONNECT:
+        with open(os.path.join(OUT, f"connect-{key}.svg"), "w", encoding="utf-8") as f:
+            f.write(connect_chip(label, icon, color))
     print("cards built")
 
 
