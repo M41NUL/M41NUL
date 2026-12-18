@@ -46,6 +46,16 @@ I am Md. Mainul Islam, an independent developer from Bangladesh. I build Android
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=M41NUL&hide_border=true&background=0D1117&stroke=30363D&ring=E11D2E&fire=E11D2E&currStreakNum=F0F0F0&sideNums=F0F0F0&currStreakLabel=F0F0F0&sideLabels=A0A0A0&dates=8A8A8A#gh-dark-mode-only" />
 </p>
 
+## Latest Projects
+
+<!--START_SECTION:projects-->
+<!--END_SECTION:projects-->
+
+## Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
 ## Contribution Activity
 
 <p align="center">
