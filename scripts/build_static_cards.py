@@ -17,27 +17,36 @@ ACCENT = "#E11D2E"
 PROFILE = [
     ("Name", "Md. Mainul Islam"),
     ("Location", "Bangladesh"),
-    ("Role", "Independent developer"),
-    ("Open to", "Collaboration on open source projects and freelance work"),
+    ("Role", "Independent developer, Android and Python"),
+    ("Available for", "Open source collaboration and freelance projects"),
+    ("Website", "mainulssandbox.vercel.app"),
 ]
 WORK = [
-    ("Focus", "Android apps with Kotlin and Jetpack Compose, Python automation, Telegram bots, web tools and REST APIs"),
-    ("Environment", "Termux and Linux, deployed on Vercel, Render and Cloudflare"),
+    ("Focus", [
+        "Android apps with Kotlin and Jetpack Compose",
+        "Python automation and Telegram bots",
+        "Web tools and REST APIs",
+    ]),
+    ("Built with", [
+        "Termux and Linux",
+        "Deployed on Vercel, Render and Cloudflare",
+    ]),
 ]
 
 # (file name, title, [(tech, brand colour), ...]); cards sharing a pair get the same height
+WHITE = "#F0F0F0"
 STACK_PAIRS = [
     [
-        ("stack-languages", "Languages", [("Python", "#3776AB"), ("Kotlin", "#7F52FF"), ("JavaScript", "#F7DF1E"), ("HTML5", "#E34F26"), ("Bash", "#4EAA25")]),
-        ("stack-cloud", "Cloud and Hosting", [("Vercel", "#F0F0F0"), ("Render", "#46E3B7"), ("Cloudflare", "#F38020"), ("Netlify", "#00C7B7"), ("Railway", "#F0F0F0")]),
+        ("stack-languages", "Languages", [("Python", "#3776AB"), ("Kotlin", "#7F52FF"), ("JavaScript", "#F7DF1E"), ("HTML5", "#E34F26"), ("CSS3", "#1572B6"), ("Bash", "#4EAA25"), ("Java", "#ED8B00")]),
+        ("stack-cloud", "Cloud and Hosting", [("Vercel", WHITE), ("Render", "#46E3B7"), ("Cloudflare", "#F38020"), ("Netlify", "#00C7B7"), ("Railway", WHITE), ("GitHub Pages", WHITE), ("GitHub Actions", "#2088FF")]),
     ],
     [
-        ("stack-mobile", "Mobile", [("Android", "#3DDC84"), ("Jetpack Compose", "#4285F4")]),
-        ("stack-backend", "Backend", [("Node.js", "#5FA04E"), ("Telegram Bots", "#2CA5E0"), ("REST APIs", "#8A8A8A")]),
+        ("stack-mobile", "Mobile", [("Android", "#3DDC84"), ("Jetpack Compose", "#4285F4"), ("Material 3", "#757575"), ("Android Studio", "#3DDC84"), ("Gradle", "#02303A")]),
+        ("stack-backend", "Backend", [("Node.js", "#5FA04E"), ("Express", WHITE), ("Flask", WHITE), ("Telegram Bots", "#2CA5E0"), ("REST APIs", "#8A8A8A")]),
     ],
     [
-        ("stack-database", "Database", [("MongoDB", "#47A248"), ("Firebase", "#FFCA28")]),
-        ("stack-tools", "Tools", [("Git", "#F05032"), ("Linux", "#FCC624"), ("Termux", "#F0F0F0"), ("VS Code", "#007ACC"), ("npm", "#CB3837")]),
+        ("stack-tools", "Tools", [("Git", "#F05032"), ("GitHub", WHITE), ("Linux", "#FCC624"), ("Termux", WHITE), ("VS Code", "#007ACC"), ("npm", "#CB3837"), ("Postman", "#FF6C37")]),
+        ("stack-database", "Database", [("MongoDB", "#47A248"), ("Firebase", "#FFCA28"), ("SQLite", "#5BB0E0"), ("Supabase", "#3ECF8E")]),
     ],
 ]
 
@@ -70,6 +79,23 @@ def layout_info(title, rows):
     return parts, last + 18
 
 
+def layout_bullets(title, sections):
+    parts, y, last = [title_el(title)], 54, 54
+    for label, items in sections:
+        parts.append(f'<text x="20" y="{y}" font-size="11" fill="{MUTED}">{esc(label)}</text>')
+        y += 20
+        for item in items:
+            for i, line in enumerate(textwrap.wrap(item, 40)):
+                last = y
+                if i == 0:
+                    parts.append(f'<circle cx="25" cy="{y - 4}" r="2.5" fill="{ACCENT}"/>')
+                parts.append(f'<text x="35" y="{y}" font-size="13" fill="{TEXT}">{esc(line)}</text>')
+                y += 17
+            y += 2
+        y += 8
+    return parts, last + 18
+
+
 def layout_chips(title, techs):
     parts, x, y = [title_el(title)], 20, 40
     for name, color in techs:
@@ -91,7 +117,7 @@ def save(name, title, parts, h):
 
 def main():
     a, ha = layout_info("Profile", PROFILE)
-    b, hb = layout_info("Work", WORK)
+    b, hb = layout_bullets("Work", WORK)
     h = max(ha, hb)
     save("profile", "Profile", a, h)
     save("work", "Work", b, h)

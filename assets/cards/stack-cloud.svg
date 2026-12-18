@@ -19,4 +19,10 @@
 <rect x="20" y="70" width="70" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
 <circle cx="31" cy="81" r="4" fill="#F0F0F0"/>
 <text x="40" y="85" font-size="12" fill="#C9D1D9">Railway</text>
+<rect x="96" y="70" width="103" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="107" cy="81" r="4" fill="#F0F0F0"/>
+<text x="116" y="85" font-size="12" fill="#C9D1D9">GitHub Pages</text>
+<rect x="205" y="70" width="116" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="216" cy="81" r="4" fill="#2088FF"/>
+<text x="225" y="85" font-size="12" fill="#C9D1D9">GitHub Actions</text>
 </svg>

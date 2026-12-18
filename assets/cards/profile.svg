@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="167" viewBox="0 0 360 167" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="230" viewBox="0 0 360 230" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
 <title>Profile</title>
-<defs><clipPath id="c"><rect x="0.5" y="0.5" width="359" height="166" rx="8"/></clipPath></defs>
-<rect x="0.5" y="0.5" width="359" height="166" rx="8" fill="#0D1117" stroke="#30363D"/>
-<rect x="0" y="0" width="3" height="167" fill="#E11D2E" clip-path="url(#c)"/>
+<defs><clipPath id="c"><rect x="0.5" y="0.5" width="359" height="229" rx="8"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="359" height="229" rx="8" fill="#0D1117" stroke="#30363D"/>
+<rect x="0" y="0" width="3" height="230" fill="#E11D2E" clip-path="url(#c)"/>
 <text x="20" y="27" font-size="15" font-weight="600" fill="#F0F0F0">Profile</text>
 <text x="20" y="54" font-size="11" fill="#8A8A8A">Name</text>
 <text x="104" y="54" font-size="13" fill="#C9D1D9">Md. Mainul Islam</text>
 <text x="20" y="80" font-size="11" fill="#8A8A8A">Location</text>
 <text x="104" y="80" font-size="13" fill="#C9D1D9">Bangladesh</text>
 <text x="20" y="106" font-size="11" fill="#8A8A8A">Role</text>
-<text x="104" y="106" font-size="13" fill="#C9D1D9">Independent developer</text>
-<text x="20" y="132" font-size="11" fill="#8A8A8A">Open to</text>
-<text x="104" y="132" font-size="13" fill="#C9D1D9">Collaboration on open source</text>
-<text x="104" y="149" font-size="13" fill="#C9D1D9">projects and freelance work</text>
+<text x="104" y="106" font-size="13" fill="#C9D1D9">Independent developer, Android</text>
+<text x="104" y="123" font-size="13" fill="#C9D1D9">and Python</text>
+<text x="20" y="149" font-size="11" fill="#8A8A8A">Available for</text>
+<text x="104" y="149" font-size="13" fill="#C9D1D9">Open source collaboration and</text>
+<text x="104" y="166" font-size="13" fill="#C9D1D9">freelance projects</text>
+<text x="20" y="192" font-size="11" fill="#8A8A8A">Website</text>
+<text x="104" y="192" font-size="13" fill="#C9D1D9">mainulssandbox.vercel.app</text>
 </svg>

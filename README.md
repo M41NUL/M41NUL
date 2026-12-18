@@ -14,22 +14,24 @@
 
 ## About
 
-I am Md. Mainul Islam, an independent developer from Bangladesh. I build Android apps, Python automation, Telegram bots and web tools, and I like turning small ideas into tools people actually use.
+Hi, I'm **Mainul**, an independent developer from Bangladesh. I build Android apps, Python automation, Telegram bots and web tools, mostly from Termux and Linux.
+
+I like turning small ideas into fast, simple tools that people actually use, and I'm always open to working on open source projects together.
 
 <p align="center">
-  <img alt="Profile: Md. Mainul Islam, Bangladesh, independent developer, open to open source collaboration and freelance work" src="assets/cards/profile.svg" width="360" />
-  <img alt="Work: Android apps with Kotlin and Jetpack Compose, Python automation, Telegram bots, web tools and REST APIs; Termux and Linux, deployed on Vercel, Render and Cloudflare" src="assets/cards/work.svg" width="360" />
+  <img alt="Profile: Name Md. Mainul Islam; Location Bangladesh; Role Independent developer, Android and Python; Available for Open source collaboration and freelance projects; Website mainulssandbox.vercel.app" src="assets/cards/profile.svg" width="360" />
+  <img alt="Work: Focus: Android apps with Kotlin and Jetpack Compose, Python automation and Telegram bots, Web tools and REST APIs; Built with: Termux and Linux, Deployed on Vercel, Render and Cloudflare" src="assets/cards/work.svg" width="360" />
 </p>
 
 ## Tech Stack
 
 <p align="center">
-  <img alt="Languages: Python, Kotlin, JavaScript, HTML5, Bash" src="assets/cards/stack-languages.svg" width="360" />
-  <img alt="Cloud and Hosting: Vercel, Render, Cloudflare, Netlify, Railway" src="assets/cards/stack-cloud.svg" width="360" />
-  <img alt="Mobile: Android, Jetpack Compose" src="assets/cards/stack-mobile.svg" width="360" />
-  <img alt="Backend: Node.js, Telegram Bots, REST APIs" src="assets/cards/stack-backend.svg" width="360" />
-  <img alt="Database: MongoDB, Firebase" src="assets/cards/stack-database.svg" width="360" />
-  <img alt="Tools: Git, Linux, Termux, VS Code, npm" src="assets/cards/stack-tools.svg" width="360" />
+  <img alt="Languages: Python, Kotlin, JavaScript, HTML5, CSS3, Bash, Java" src="assets/cards/stack-languages.svg" width="360" />
+  <img alt="Cloud and Hosting: Vercel, Render, Cloudflare, Netlify, Railway, GitHub Pages, GitHub Actions" src="assets/cards/stack-cloud.svg" width="360" />
+  <img alt="Mobile: Android, Jetpack Compose, Material 3, Android Studio, Gradle" src="assets/cards/stack-mobile.svg" width="360" />
+  <img alt="Backend: Node.js, Express, Flask, Telegram Bots, REST APIs" src="assets/cards/stack-backend.svg" width="360" />
+  <img alt="Tools: Git, GitHub, Linux, Termux, VS Code, npm, Postman" src="assets/cards/stack-tools.svg" width="360" />
+  <img alt="Database: MongoDB, Firebase, SQLite, Supabase" src="assets/cards/stack-database.svg" width="360" />
 </p>
 
 ## GitHub Analytics

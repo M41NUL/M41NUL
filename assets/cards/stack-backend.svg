@@ -1,16 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="78" viewBox="0 0 360 78" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="108" viewBox="0 0 360 108" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
 <title>Backend</title>
-<defs><clipPath id="c"><rect x="0.5" y="0.5" width="359" height="77" rx="8"/></clipPath></defs>
-<rect x="0.5" y="0.5" width="359" height="77" rx="8" fill="#0D1117" stroke="#30363D"/>
-<rect x="0" y="0" width="3" height="78" fill="#E11D2E" clip-path="url(#c)"/>
+<defs><clipPath id="c"><rect x="0.5" y="0.5" width="359" height="107" rx="8"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="359" height="107" rx="8" fill="#0D1117" stroke="#30363D"/>
+<rect x="0" y="0" width="3" height="108" fill="#E11D2E" clip-path="url(#c)"/>
 <text x="20" y="27" font-size="15" font-weight="600" fill="#F0F0F0">Backend</text>
 <rect x="20" y="40" width="70" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
 <circle cx="31" cy="51" r="4" fill="#5FA04E"/>
 <text x="40" y="55" font-size="12" fill="#C9D1D9">Node.js</text>
-<rect x="96" y="40" width="109" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
-<circle cx="107" cy="51" r="4" fill="#2CA5E0"/>
-<text x="116" y="55" font-size="12" fill="#C9D1D9">Telegram Bots</text>
-<rect x="211" y="40" width="83" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
-<circle cx="222" cy="51" r="4" fill="#8A8A8A"/>
-<text x="231" y="55" font-size="12" fill="#C9D1D9">REST APIs</text>
+<rect x="96" y="40" width="70" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="107" cy="51" r="4" fill="#F0F0F0"/>
+<text x="116" y="55" font-size="12" fill="#C9D1D9">Express</text>
+<rect x="172" y="40" width="57" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="183" cy="51" r="4" fill="#F0F0F0"/>
+<text x="192" y="55" font-size="12" fill="#C9D1D9">Flask</text>
+<rect x="20" y="70" width="109" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="31" cy="81" r="4" fill="#2CA5E0"/>
+<text x="40" y="85" font-size="12" fill="#C9D1D9">Telegram Bots</text>
+<rect x="135" y="70" width="83" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="146" cy="81" r="4" fill="#8A8A8A"/>
+<text x="155" y="85" font-size="12" fill="#C9D1D9">REST APIs</text>
 </svg>

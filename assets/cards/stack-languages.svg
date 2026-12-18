@@ -17,6 +17,12 @@
 <circle cx="265" cy="51" r="4" fill="#E34F26"/>
 <text x="274" y="55" font-size="12" fill="#C9D1D9">HTML5</text>
 <rect x="20" y="70" width="50" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
-<circle cx="31" cy="81" r="4" fill="#4EAA25"/>
-<text x="40" y="85" font-size="12" fill="#C9D1D9">Bash</text>
+<circle cx="31" cy="81" r="4" fill="#1572B6"/>
+<text x="40" y="85" font-size="12" fill="#C9D1D9">CSS3</text>
+<rect x="76" y="70" width="50" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="87" cy="81" r="4" fill="#4EAA25"/>
+<text x="96" y="85" font-size="12" fill="#C9D1D9">Bash</text>
+<rect x="132" y="70" width="50" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="143" cy="81" r="4" fill="#ED8B00"/>
+<text x="152" y="85" font-size="12" fill="#C9D1D9">Java</text>
 </svg>
