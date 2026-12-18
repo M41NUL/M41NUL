@@ -22,7 +22,7 @@ WIDE = 724       # full-row card (two normal cards + the gap between them)
 FONT = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 BG, BORDER, NAME, TEXT, MUTED, CHIP_BG = "#0D1117", "#30363D", "#F0F0F0", "#C9D1D9", "#8A8A8A", "#161B22"
 ACCENT = "#E11D2E"
-CARD_VERSION = 2   # bump this when you change a card: GitHub caches images by file name
+CARD_VERSION = 3   # bump this when you change a card: GitHub caches images by file name
 README = os.path.join(HERE, "..", "README.md")
 WHITE = "#F0F0F0"
 GREY = "#9AA4AF"
@@ -84,19 +84,19 @@ ICON = {
     "Prisma": "prisma", "Elasticsearch": "elasticsearch", "Neo4j": "neo4j", "CockroachDB": "cockroachlabs",
 }
 
-# (file name, title, width, [(tech, icon colour), ...]); cards in one row share a height
+# (file name, title, width, [(tech, icon colour), ...]); every stack card is full width and sized to its own chips
 STACK_ROWS = [
     [
-        ("stack-languages", "Languages", W, [("Python", "#3776AB"), ("Kotlin", "#7F52FF"), ("JavaScript", "#F7DF1E"), ("TypeScript", "#3178C6"), ("HTML5", "#E34F26"), ("CSS3", "#1572B6"), ("Bash", "#4EAA25"), ("Java", "#ED8B00"), ("PHP", "#777BB4"), ("C++", "#00599C"), ("C", "#A8B9CC"), ("Go", "#00ADD8"), ("Rust", "#DEA584"), ("Dart", "#0175C2"), ("Lua", "#6C7BD9"), ("Ruby", "#CC342D")]),
-        ("stack-cloud", "Cloud and Hosting", W, [("Vercel", WHITE), ("Render", "#46E3B7"), ("Cloudflare", "#F38020"), ("Netlify", "#00C7B7"), ("Railway", WHITE), ("Fly.io", "#9B7BFF"), ("Koyeb", WHITE), ("Firebase Hosting", "#FFCA28"), ("Hugging Face", "#FFD21E"), ("DigitalOcean", "#0080FF"), ("Replit", "#F26207"), ("Google Cloud", "#4285F4"), ("Vultr", "#5AB0F7")]),
+        ("stack-languages", "Languages", WIDE, [("Python", "#3776AB"), ("Kotlin", "#7F52FF"), ("JavaScript", "#F7DF1E"), ("TypeScript", "#3178C6"), ("HTML5", "#E34F26"), ("CSS3", "#1572B6"), ("Bash", "#4EAA25"), ("Java", "#ED8B00"), ("PHP", "#777BB4"), ("C++", "#00599C"), ("C", "#A8B9CC"), ("Go", "#00ADD8"), ("Rust", "#DEA584"), ("Dart", "#0175C2"), ("Lua", "#6C7BD9"), ("Ruby", "#CC342D")]),
+        ("stack-cloud", "Cloud and Hosting", WIDE, [("Vercel", WHITE), ("Render", "#46E3B7"), ("Cloudflare", "#F38020"), ("Netlify", "#00C7B7"), ("Railway", WHITE), ("Fly.io", "#9B7BFF"), ("Koyeb", WHITE), ("Firebase Hosting", "#FFCA28"), ("Hugging Face", "#FFD21E"), ("DigitalOcean", "#0080FF"), ("Replit", "#F26207"), ("Google Cloud", "#4285F4"), ("Vultr", "#5AB0F7")]),
     ],
     [
-        ("stack-mobile", "Mobile Development", W, [("Android", ANDROID), ("Kotlin", "#7F52FF"), ("Jetpack Compose", "#4285F4"), ("Material 3", "#9AA4AF"), ("Android Studio", ANDROID), ("Gradle", "#8FB8C7"), ("Room", ANDROID), ("Retrofit", ANDROID), ("Coroutines", "#7F52FF"), ("Firebase", "#FFCA28"), ("WebView", ANDROID), ("Flutter", "#54C5F8"), ("Expo", WHITE), ("Google Play", "#34A853"), ("Capacitor", "#53B9FF")]),
-        ("stack-backend", "Backend", W, [("Node.js", "#5FA04E"), ("Express", WHITE), ("Flask", WHITE), ("FastAPI", "#009688"), ("REST APIs", GREY), ("Socket.IO", WHITE), ("JWT", "#D63AFF"), ("Webhooks", GREY), ("Serverless", "#FD5750")]),
+        ("stack-mobile", "Mobile Development", WIDE, [("Android", ANDROID), ("Kotlin", "#7F52FF"), ("Jetpack Compose", "#4285F4"), ("Material 3", "#9AA4AF"), ("Android Studio", ANDROID), ("Gradle", "#8FB8C7"), ("Room", ANDROID), ("Retrofit", ANDROID), ("Coroutines", "#7F52FF"), ("Firebase", "#FFCA28"), ("WebView", ANDROID), ("Flutter", "#54C5F8"), ("Expo", WHITE), ("Google Play", "#34A853"), ("Capacitor", "#53B9FF")]),
+        ("stack-backend", "Backend", WIDE, [("Node.js", "#5FA04E"), ("Express", WHITE), ("Flask", WHITE), ("FastAPI", "#009688"), ("REST APIs", GREY), ("Socket.IO", WHITE), ("JWT", "#D63AFF"), ("Webhooks", GREY), ("Serverless", "#FD5750")]),
     ],
     [
-        ("stack-bots", "Bots and Automation", W, [("Automation Bots", GREY), ("Telegram Bots", "#2CA5E0"), ("WhatsApp Bots", "#25D366"), ("Facebook Bots", "#1877F2"), ("Instagram Bots", "#E4405F"), ("Discord Bots", "#5865F2"), ("Game Bots", "#FFB300")]),
-        ("stack-database", "Database", W, [("MongoDB", "#47A248"), ("Firebase", "#FFCA28"), ("SQLite", "#5BB0E0"), ("Supabase", "#3ECF8E"), ("PostgreSQL", "#4169E1"), ("MySQL", "#4479A1"), ("MariaDB", "#C0765A"), ("Redis", "#FF4438"), ("Upstash", "#00E9A3"), ("Turso", "#4FF8D2"), ("Appwrite", "#F02E65"), ("PocketBase", WHITE), ("Prisma", "#6B7FD7"), ("Elasticsearch", "#00BFB3"), ("Neo4j", "#4581C3"), ("CockroachDB", "#8A63FF")]),
+        ("stack-bots", "Bots and Automation", WIDE, [("Automation Bots", GREY), ("Telegram Bots", "#2CA5E0"), ("WhatsApp Bots", "#25D366"), ("Facebook Bots", "#1877F2"), ("Instagram Bots", "#E4405F"), ("Discord Bots", "#5865F2"), ("Game Bots", "#FFB300")]),
+        ("stack-database", "Database", WIDE, [("MongoDB", "#47A248"), ("Firebase", "#FFCA28"), ("SQLite", "#5BB0E0"), ("Supabase", "#3ECF8E"), ("PostgreSQL", "#4169E1"), ("MySQL", "#4479A1"), ("MariaDB", "#C0765A"), ("Redis", "#FF4438"), ("Upstash", "#00E9A3"), ("Turso", "#4FF8D2"), ("Appwrite", "#F02E65"), ("PocketBase", WHITE), ("Prisma", "#6B7FD7"), ("Elasticsearch", "#00BFB3"), ("Neo4j", "#4581C3"), ("CockroachDB", "#8A63FF")]),
     ],
     [
         ("stack-tools", "Tools", WIDE, [("Git", "#F05032"), ("GitHub", WHITE), ("Linux", "#FCC624"), ("Termux", WHITE), ("VS Code", "#007ACC"), ("npm", "#CB3837"), ("Postman", "#FF6C37"), ("Docker", "#2496ED"), ("Vim", "#019733"), ("curl", WHITE), ("ADB", ANDROID), ("Nginx", "#009639"), ("Termius", "#3DD6C0"), ("Figma", "#F24E1E"), ("Wireshark", "#1679A7"), ("ngrok", "#6F8BFF")]),
@@ -213,11 +213,10 @@ def main():
     save("work", "Work", b, W, h)
     print("profile/work height", h)
     for row in STACK_ROWS:
-        laid = [(n, t, w, *layout_chips(t, techs, w)) for n, t, w, techs in row]
-        h = max(x[4] for x in laid)
-        for n, t, w, parts, _ in laid:
+        for n, t, w, techs in row:
+            parts, h = layout_chips(t, techs, w)
             save(n, t, parts, w, h)
-        print([x[0] for x in laid], "height", h)
+            print(n, "height", h)
     sync_readme()
 
 
