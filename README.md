@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Hi, I'm Mainul - Developer" width="100%" />
+  <img src="assets/banner-v2.svg" alt="Hi, I'm Mainul - Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -19,20 +19,20 @@ Hi, I'm **Mainul**, an independent developer from Bangladesh. I build Android ap
 I like turning small ideas into fast, simple tools that people actually use, and I'm always open to working on open source projects together.
 
 <p align="center">
-  <img alt="Profile: Name Md. Mainul Islam; Location Bangladesh; Role Independent developer, Android and Python; Available for Open source collaboration and freelance projects" src="assets/cards/profile.svg" width="360" />
-  <img alt="Work: Focus: Android apps with Kotlin and Jetpack Compose, Python automation and Telegram bots, Web tools and REST APIs; Built with: Termux and Linux, Deployed on Vercel, Render and Cloudflare" src="assets/cards/work.svg" width="360" />
+  <img alt="Profile: Name Md. Mainul Islam; Location Bangladesh; Role Independent developer, Android and Python; Available for Open source collaboration and freelance projects" src="assets/cards/profile-v2.svg" width="360" />
+  <img alt="Work: Focus: Android apps with Kotlin and Jetpack Compose, Python automation and Telegram bots, Web tools and REST APIs; Built with: Termux and Linux, Deployed on Vercel, Render and Cloudflare" src="assets/cards/work-v2.svg" width="360" />
 </p>
 
 ## Tech Stack
 
 <p align="center">
-  <img alt="Languages: Python, Kotlin, JavaScript, TypeScript, HTML5, CSS3, Bash, Java, PHP, C++, C" src="assets/cards/stack-languages.svg" width="360" />
-  <img alt="Cloud and Hosting: Vercel, Render, Cloudflare, Netlify, Railway, GitHub Pages, GitHub Actions, Fly.io, Koyeb, Firebase Hosting, Hugging Face, DigitalOcean, Replit" src="assets/cards/stack-cloud.svg" width="360" />
-  <img alt="Mobile: Android, Kotlin, Jetpack Compose, Material 3, Android Studio, Gradle, Room, Retrofit, Coroutines, Firebase, WebView" src="assets/cards/stack-mobile.svg" width="360" />
-  <img alt="Backend: Node.js, Express, Flask, FastAPI, REST APIs, Socket.IO, JWT, Webhooks, Serverless" src="assets/cards/stack-backend.svg" width="360" />
-  <img alt="Bots and Automation: Automation Bots, Telegram Bots, WhatsApp Bots, Facebook Bots, Instagram Bots, Discord Bots, Game Bots" src="assets/cards/stack-bots.svg" width="360" />
-  <img alt="Database: MongoDB, Firebase, SQLite, Supabase, PostgreSQL, MySQL, MariaDB, Redis, Upstash, Turso" src="assets/cards/stack-database.svg" width="360" />
-  <img alt="Tools: Git, GitHub, Linux, Termux, VS Code, npm, Postman, Docker, Vim, curl, ADB" src="assets/cards/stack-tools.svg" width="724" />
+  <img alt="Languages: Python, Kotlin, JavaScript, TypeScript, HTML5, CSS3, Bash, Java, PHP, C++, C, Go, Rust, Dart, Lua, Ruby" src="assets/cards/stack-languages-v2.svg" width="360" />
+  <img alt="Cloud and Hosting: Vercel, Render, Cloudflare, Netlify, Railway, Fly.io, Koyeb, Firebase Hosting, Hugging Face, DigitalOcean, Replit, Google Cloud, Vultr" src="assets/cards/stack-cloud-v2.svg" width="360" />
+  <img alt="Mobile Development: Android, Kotlin, Jetpack Compose, Material 3, Android Studio, Gradle, Room, Retrofit, Coroutines, Firebase, WebView, Flutter, Expo, Google Play, Capacitor" src="assets/cards/stack-mobile-v2.svg" width="360" />
+  <img alt="Backend: Node.js, Express, Flask, FastAPI, REST APIs, Socket.IO, JWT, Webhooks, Serverless" src="assets/cards/stack-backend-v2.svg" width="360" />
+  <img alt="Bots and Automation: Automation Bots, Telegram Bots, WhatsApp Bots, Facebook Bots, Instagram Bots, Discord Bots, Game Bots" src="assets/cards/stack-bots-v2.svg" width="360" />
+  <img alt="Database: MongoDB, Firebase, SQLite, Supabase, PostgreSQL, MySQL, MariaDB, Redis, Upstash, Turso, Appwrite, PocketBase, Prisma, Elasticsearch, Neo4j, CockroachDB" src="assets/cards/stack-database-v2.svg" width="360" />
+  <img alt="Tools: Git, GitHub, Linux, Termux, VS Code, npm, Postman, Docker, Vim, curl, ADB, Nginx, Termius, Figma, Wireshark, ngrok" src="assets/cards/stack-tools-v2.svg" width="724" />
 </p>
 
 ## GitHub Analytics

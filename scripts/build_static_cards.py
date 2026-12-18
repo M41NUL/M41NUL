@@ -22,6 +22,8 @@ WIDE = 724       # full-row card (two normal cards + the gap between them)
 FONT = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 BG, BORDER, NAME, TEXT, MUTED, CHIP_BG = "#0D1117", "#30363D", "#F0F0F0", "#C9D1D9", "#8A8A8A", "#161B22"
 ACCENT = "#E11D2E"
+CARD_VERSION = 2   # bump this when you change a card: GitHub caches images by file name
+README = os.path.join(HERE, "..", "README.md")
 WHITE = "#F0F0F0"
 GREY = "#9AA4AF"
 ANDROID = "#3DDC84"
@@ -51,16 +53,17 @@ ICON = {
     # languages
     "Python": "python", "Kotlin": "kotlin", "JavaScript": "javascript", "TypeScript": "typescript",
     "HTML5": "html5", "CSS3": "css", "Bash": "gnubash", "Java": "openjdk", "PHP": "php",
-    "C++": "cplusplus", "C": "c",
+    "C++": "cplusplus", "C": "c", "Go": "go", "Rust": "rust", "Dart": "dart", "Lua": "lua", "Ruby": "ruby",
     # cloud and hosting
     "Vercel": "vercel", "Render": "render", "Cloudflare": "cloudflare", "Netlify": "netlify",
-    "Railway": "railway", "GitHub Pages": "githubpages", "GitHub Actions": "githubactions",
+    "Railway": "railway", "Google Cloud": "googlecloud", "Vultr": "vultr",
     "Fly.io": "flydotio", "Koyeb": "koyeb", "Firebase Hosting": "firebase",
     "Hugging Face": "huggingface", "DigitalOcean": "digitalocean", "Replit": "replit",
     # mobile
     "Android": "android", "Jetpack Compose": "jetpackcompose", "Material 3": "materialdesign",
     "Android Studio": "androidstudio", "Gradle": "gradle", "Room": "mdi-database",
     "Retrofit": "mdi-swap-vertical", "Coroutines": "mdi-sync", "WebView": "mdi-web",
+    "Flutter": "flutter", "Expo": "expo", "Google Play": "googleplay", "Capacitor": "capacitor",
     # backend
     "Node.js": "nodedotjs", "Express": "express", "Flask": "flask", "FastAPI": "fastapi",
     "REST APIs": "mdi-api", "Socket.IO": "socketdotio", "JWT": "jsonwebtokens",
@@ -73,28 +76,30 @@ ICON = {
     "Git": "git", "GitHub": "github", "Linux": "linux", "Termux": "fa-terminal",
     "VS Code": "mdi-microsoft-visual-studio-code", "npm": "npm", "Postman": "postman",
     "Docker": "docker", "Vim": "vim", "curl": "curl", "ADB": "android",
+    "Nginx": "nginx", "Termius": "termius", "Figma": "figma", "Wireshark": "wireshark", "ngrok": "ngrok",
     # database
     "MongoDB": "mongodb", "Firebase": "firebase", "SQLite": "sqlite", "Supabase": "supabase",
     "PostgreSQL": "postgresql", "MySQL": "mysql", "MariaDB": "mariadb", "Redis": "redis",
-    "Upstash": "upstash", "Turso": "turso",
+    "Upstash": "upstash", "Turso": "turso", "Appwrite": "appwrite", "PocketBase": "pocketbase",
+    "Prisma": "prisma", "Elasticsearch": "elasticsearch", "Neo4j": "neo4j", "CockroachDB": "cockroachlabs",
 }
 
 # (file name, title, width, [(tech, icon colour), ...]); cards in one row share a height
 STACK_ROWS = [
     [
-        ("stack-languages", "Languages", W, [("Python", "#3776AB"), ("Kotlin", "#7F52FF"), ("JavaScript", "#F7DF1E"), ("TypeScript", "#3178C6"), ("HTML5", "#E34F26"), ("CSS3", "#1572B6"), ("Bash", "#4EAA25"), ("Java", "#ED8B00"), ("PHP", "#777BB4"), ("C++", "#00599C"), ("C", "#A8B9CC")]),
-        ("stack-cloud", "Cloud and Hosting", W, [("Vercel", WHITE), ("Render", "#46E3B7"), ("Cloudflare", "#F38020"), ("Netlify", "#00C7B7"), ("Railway", WHITE), ("GitHub Pages", WHITE), ("GitHub Actions", "#2088FF"), ("Fly.io", "#9B7BFF"), ("Koyeb", WHITE), ("Firebase Hosting", "#FFCA28"), ("Hugging Face", "#FFD21E"), ("DigitalOcean", "#0080FF"), ("Replit", "#F26207")]),
+        ("stack-languages", "Languages", W, [("Python", "#3776AB"), ("Kotlin", "#7F52FF"), ("JavaScript", "#F7DF1E"), ("TypeScript", "#3178C6"), ("HTML5", "#E34F26"), ("CSS3", "#1572B6"), ("Bash", "#4EAA25"), ("Java", "#ED8B00"), ("PHP", "#777BB4"), ("C++", "#00599C"), ("C", "#A8B9CC"), ("Go", "#00ADD8"), ("Rust", "#DEA584"), ("Dart", "#0175C2"), ("Lua", "#6C7BD9"), ("Ruby", "#CC342D")]),
+        ("stack-cloud", "Cloud and Hosting", W, [("Vercel", WHITE), ("Render", "#46E3B7"), ("Cloudflare", "#F38020"), ("Netlify", "#00C7B7"), ("Railway", WHITE), ("Fly.io", "#9B7BFF"), ("Koyeb", WHITE), ("Firebase Hosting", "#FFCA28"), ("Hugging Face", "#FFD21E"), ("DigitalOcean", "#0080FF"), ("Replit", "#F26207"), ("Google Cloud", "#4285F4"), ("Vultr", "#5AB0F7")]),
     ],
     [
-        ("stack-mobile", "Mobile", W, [("Android", ANDROID), ("Kotlin", "#7F52FF"), ("Jetpack Compose", "#4285F4"), ("Material 3", "#9AA4AF"), ("Android Studio", ANDROID), ("Gradle", "#8FB8C7"), ("Room", ANDROID), ("Retrofit", ANDROID), ("Coroutines", "#7F52FF"), ("Firebase", "#FFCA28"), ("WebView", ANDROID)]),
+        ("stack-mobile", "Mobile Development", W, [("Android", ANDROID), ("Kotlin", "#7F52FF"), ("Jetpack Compose", "#4285F4"), ("Material 3", "#9AA4AF"), ("Android Studio", ANDROID), ("Gradle", "#8FB8C7"), ("Room", ANDROID), ("Retrofit", ANDROID), ("Coroutines", "#7F52FF"), ("Firebase", "#FFCA28"), ("WebView", ANDROID), ("Flutter", "#54C5F8"), ("Expo", WHITE), ("Google Play", "#34A853"), ("Capacitor", "#53B9FF")]),
         ("stack-backend", "Backend", W, [("Node.js", "#5FA04E"), ("Express", WHITE), ("Flask", WHITE), ("FastAPI", "#009688"), ("REST APIs", GREY), ("Socket.IO", WHITE), ("JWT", "#D63AFF"), ("Webhooks", GREY), ("Serverless", "#FD5750")]),
     ],
     [
         ("stack-bots", "Bots and Automation", W, [("Automation Bots", GREY), ("Telegram Bots", "#2CA5E0"), ("WhatsApp Bots", "#25D366"), ("Facebook Bots", "#1877F2"), ("Instagram Bots", "#E4405F"), ("Discord Bots", "#5865F2"), ("Game Bots", "#FFB300")]),
-        ("stack-database", "Database", W, [("MongoDB", "#47A248"), ("Firebase", "#FFCA28"), ("SQLite", "#5BB0E0"), ("Supabase", "#3ECF8E"), ("PostgreSQL", "#4169E1"), ("MySQL", "#4479A1"), ("MariaDB", "#C0765A"), ("Redis", "#FF4438"), ("Upstash", "#00E9A3"), ("Turso", "#4FF8D2")]),
+        ("stack-database", "Database", W, [("MongoDB", "#47A248"), ("Firebase", "#FFCA28"), ("SQLite", "#5BB0E0"), ("Supabase", "#3ECF8E"), ("PostgreSQL", "#4169E1"), ("MySQL", "#4479A1"), ("MariaDB", "#C0765A"), ("Redis", "#FF4438"), ("Upstash", "#00E9A3"), ("Turso", "#4FF8D2"), ("Appwrite", "#F02E65"), ("PocketBase", WHITE), ("Prisma", "#6B7FD7"), ("Elasticsearch", "#00BFB3"), ("Neo4j", "#4581C3"), ("CockroachDB", "#8A63FF")]),
     ],
     [
-        ("stack-tools", "Tools", WIDE, [("Git", "#F05032"), ("GitHub", WHITE), ("Linux", "#FCC624"), ("Termux", WHITE), ("VS Code", "#007ACC"), ("npm", "#CB3837"), ("Postman", "#FF6C37"), ("Docker", "#2496ED"), ("Vim", "#019733"), ("curl", WHITE), ("ADB", ANDROID)]),
+        ("stack-tools", "Tools", WIDE, [("Git", "#F05032"), ("GitHub", WHITE), ("Linux", "#FCC624"), ("Termux", WHITE), ("VS Code", "#007ACC"), ("npm", "#CB3837"), ("Postman", "#FF6C37"), ("Docker", "#2496ED"), ("Vim", "#019733"), ("curl", WHITE), ("ADB", ANDROID), ("Nginx", "#009639"), ("Termius", "#3DD6C0"), ("Figma", "#F24E1E"), ("Wireshark", "#1679A7"), ("ngrok", "#6F8BFF")]),
     ],
 ]
 
@@ -184,8 +189,20 @@ def layout_chips(title, techs, w):
 
 def save(name, title, parts, w, h):
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT, f"{name}.svg"), "w", encoding="utf-8") as f:
+    for f in os.listdir(OUT):  # drop older copies of this card
+        if f == f"{name}.svg" or re.fullmatch(re.escape(name) + r"-v\d+\.svg", f):
+            os.remove(os.path.join(OUT, f))
+    with open(os.path.join(OUT, f"{name}-v{CARD_VERSION}.svg"), "w", encoding="utf-8") as f:
         f.write(frame(w, h, "\n".join(parts), title))
+
+
+def sync_readme():
+    """Point the README at the versioned card files."""
+    with open(README, encoding="utf-8") as f:
+        text = f.read()
+    text = re.sub(r"assets/cards/([a-z-]+?)(?:-v\d+)?\.svg", rf"assets/cards/\1-v{CARD_VERSION}.svg", text)
+    with open(README, "w", encoding="utf-8") as f:
+        f.write(text)
 
 
 def main():
@@ -201,6 +218,7 @@ def main():
         for n, t, w, parts, _ in laid:
             save(n, t, parts, w, h)
         print([x[0] for x in laid], "height", h)
+    sync_readme()
 
 
 if __name__ == "__main__":
