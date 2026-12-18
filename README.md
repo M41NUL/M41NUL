@@ -49,11 +49,24 @@ I am Md. Mainul Islam, an independent developer from Bangladesh. I build Android
 ## Latest Projects
 
 <!--START_SECTION:projects-->
+<p align="center">
+<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-light-255ecbe1.svg#gh-light-mode-only" width="360" /><img alt="MusicStudio" src="assets/generated/card-MusicStudio-dark-754e2535.svg#gh-dark-mode-only" width="360" /></a>
+<a href="https://github.com/M41NUL/Sora"><img alt="Sora" src="assets/generated/card-Sora-light-f813f72c.svg#gh-light-mode-only" width="360" /><img alt="Sora" src="assets/generated/card-Sora-dark-3dd27660.svg#gh-dark-mode-only" width="360" /></a>
+<a href="https://github.com/M41NUL/musicstudio-legal"><img alt="musicstudio-legal" src="assets/generated/card-musicstudio-legal-light-785866bb.svg#gh-light-mode-only" width="360" /><img alt="musicstudio-legal" src="assets/generated/card-musicstudio-legal-dark-1113e71d.svg#gh-dark-mode-only" width="360" /></a>
+<a href="https://github.com/M41NUL/CONTROL-PANEL"><img alt="CONTROL-PANEL" src="assets/generated/card-CONTROL-PANEL-light-231a72ba.svg#gh-light-mode-only" width="360" /><img alt="CONTROL-PANEL" src="assets/generated/card-CONTROL-PANEL-dark-a16fce0f.svg#gh-dark-mode-only" width="360" /></a>
+<a href="https://github.com/M41NUL/NetMonitor"><img alt="NetMonitor" src="assets/generated/card-NetMonitor-light-80b30044.svg#gh-light-mode-only" width="360" /><img alt="NetMonitor" src="assets/generated/card-NetMonitor-dark-28256e52.svg#gh-dark-mode-only" width="360" /></a>
+<a href="https://github.com/M41NUL/BG-Remover"><img alt="BG-Remover" src="assets/generated/card-BG-Remover-light-f7e47154.svg#gh-light-mode-only" width="360" /><img alt="BG-Remover" src="assets/generated/card-BG-Remover-dark-6f3586d1.svg#gh-dark-mode-only" width="360" /></a>
+</p>
 <!--END_SECTION:projects-->
 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+- [Update index.html](https://github.com/M41NUL/MusicStudio/commit/4da8c2bacd827f5757960f38b6a176f739140f61) · `MusicStudio` · Dec 14
+- [Update index.html](https://github.com/M41NUL/MusicStudio/commit/000fdf70269980132384d17bbc8c5ee1a00b1928) · `MusicStudio` · Dec 11
+- [Update releases.js](https://github.com/M41NUL/MusicStudio/commit/93220ce7a6ac264870f661cacbeddcd63511f1db) · `MusicStudio` · Dec 11
+- [Upload via GIT PUSH](https://github.com/M41NUL/Sora/commit/dc1449a06ba46e3b09c7be9d3b522338ed76b034) · `Sora` · Dec 8
+- [Initial commit](https://github.com/M41NUL/Sora/commit/9d684e7154641b417501e8fd2674a483131ea77e) · `Sora` · Dec 8
 <!--END_SECTION:activity-->
 
 ## Contribution Activity

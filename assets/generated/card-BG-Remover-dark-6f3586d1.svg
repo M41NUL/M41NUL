@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="84" viewBox="0 0 360 84" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>BG-Remover</title>
+<defs><clipPath id="c"><rect x="0.5" y="0.5" width="359" height="83" rx="8"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="359" height="83" rx="8" fill="#0D1117" stroke="#30363D"/>
+<rect x="0" y="0" width="3" height="84" fill="#E11D2E" clip-path="url(#c)"/>
+<text x="20" y="27" font-size="15" font-weight="600" fill="#F0F0F0">BG-Remover</text>
+<text x="20" y="48" font-size="12" fill="#A0A0A0">Free online background remover tool.</text>
+<circle cx="24" cy="69" r="4.5" fill="#E34C26"/><text x="34" y="73" font-size="11" fill="#8A8A8A">HTML</text><text x="73" y="73" font-size="11" fill="#8A8A8A">★ 9</text><text x="344" y="73" font-size="11" fill="#8A8A8A" text-anchor="end">Oct 29</text>
+</svg>
