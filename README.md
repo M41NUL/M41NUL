@@ -5,7 +5,9 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=M41NUL&label=Profile%20Views&color=111111&labelColor=555555&style=flat-square" alt="Profile Views" />
   <a href="https://github.com/M41NUL?tab=followers"><img src="https://img.shields.io/github/followers/M41NUL?label=Followers&style=flat-square&color=111111&labelColor=555555" alt="Followers" /></a>
-  <a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FM41NUL&query=%24.public_repos&label=Repositories&style=flat-square&color=111111&labelColor=555555" alt="Public Repositories" /></a>
+  <!--START_SECTION:repocount-->
+  <a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0-111111?style=flat-square&labelColor=555555" alt="Public Repositories" /></a>
+  <!--END_SECTION:repocount-->
 </p>
 
 ---
@@ -42,38 +44,23 @@ I am Md. Mainul Islam, an independent developer from Bangladesh. I build Android
 </p>
 
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=M41NUL&hide_border=true&background=FFFFFF&stroke=E5E5E5&ring=E11D2E&fire=E11D2E&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=555555&dates=777777#gh-light-mode-only" />
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=M41NUL&hide_border=true&background=0D1117&stroke=30363D&ring=E11D2E&fire=E11D2E&currStreakNum=F0F0F0&sideNums=F0F0F0&currStreakLabel=F0F0F0&sideLabels=A0A0A0&dates=8A8A8A#gh-dark-mode-only" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=M41NUL&hide_border=true&background=0D1117&stroke=30363D&ring=E11D2E&fire=E11D2E&currStreakNum=F0F0F0&sideNums=F0F0F0&currStreakLabel=F0F0F0&sideLabels=A0A0A0&dates=8A8A8A" />
 </p>
 
-## Latest Projects
+## Pinned Projects
 
 <!--START_SECTION:projects-->
-<p align="center">
-<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-light-255ecbe1.svg#gh-light-mode-only" width="360" /><img alt="MusicStudio" src="assets/generated/card-MusicStudio-dark-754e2535.svg#gh-dark-mode-only" width="360" /></a>
-<a href="https://github.com/M41NUL/Sora"><img alt="Sora" src="assets/generated/card-Sora-light-f813f72c.svg#gh-light-mode-only" width="360" /><img alt="Sora" src="assets/generated/card-Sora-dark-3dd27660.svg#gh-dark-mode-only" width="360" /></a>
-<a href="https://github.com/M41NUL/musicstudio-legal"><img alt="musicstudio-legal" src="assets/generated/card-musicstudio-legal-light-785866bb.svg#gh-light-mode-only" width="360" /><img alt="musicstudio-legal" src="assets/generated/card-musicstudio-legal-dark-1113e71d.svg#gh-dark-mode-only" width="360" /></a>
-<a href="https://github.com/M41NUL/CONTROL-PANEL"><img alt="CONTROL-PANEL" src="assets/generated/card-CONTROL-PANEL-light-231a72ba.svg#gh-light-mode-only" width="360" /><img alt="CONTROL-PANEL" src="assets/generated/card-CONTROL-PANEL-dark-a16fce0f.svg#gh-dark-mode-only" width="360" /></a>
-<a href="https://github.com/M41NUL/NetMonitor"><img alt="NetMonitor" src="assets/generated/card-NetMonitor-light-80b30044.svg#gh-light-mode-only" width="360" /><img alt="NetMonitor" src="assets/generated/card-NetMonitor-dark-28256e52.svg#gh-dark-mode-only" width="360" /></a>
-<a href="https://github.com/M41NUL/BG-Remover"><img alt="BG-Remover" src="assets/generated/card-BG-Remover-light-f7e47154.svg#gh-light-mode-only" width="360" /><img alt="BG-Remover" src="assets/generated/card-BG-Remover-dark-6f3586d1.svg#gh-dark-mode-only" width="360" /></a>
-</p>
 <!--END_SECTION:projects-->
 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-- [Update index.html](https://github.com/M41NUL/MusicStudio/commit/4da8c2bacd827f5757960f38b6a176f739140f61) · `MusicStudio` · Dec 14
-- [Update index.html](https://github.com/M41NUL/MusicStudio/commit/000fdf70269980132384d17bbc8c5ee1a00b1928) · `MusicStudio` · Dec 11
-- [Update releases.js](https://github.com/M41NUL/MusicStudio/commit/93220ce7a6ac264870f661cacbeddcd63511f1db) · `MusicStudio` · Dec 11
-- [Upload via GIT PUSH](https://github.com/M41NUL/Sora/commit/dc1449a06ba46e3b09c7be9d3b522338ed76b034) · `Sora` · Dec 8
-- [Initial commit](https://github.com/M41NUL/Sora/commit/9d684e7154641b417501e8fd2674a483131ea77e) · `Sora` · Dec 8
 <!--END_SECTION:activity-->
 
 ## Contribution Activity
 
 <p align="center">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/M41NUL/M41NUL/output/github-contribution-grid-snake.svg#gh-light-mode-only" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/M41NUL/M41NUL/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/M41NUL/M41NUL/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 ## Connect

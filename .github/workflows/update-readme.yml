@@ -26,8 +26,9 @@ jobs:
         env:
           GITHUB_USER: M41NUL
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           MAX_REPOS: "6"
-          MAX_ACTIVITY: "5"
+          MAX_ACTIVITY: "6"
         run: python scripts/update_readme.py
 
       - name: Commit changes
