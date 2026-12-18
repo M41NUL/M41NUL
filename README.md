@@ -72,10 +72,12 @@ I like turning small ideas into fast, simple tools that people actually use, and
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/M41NUL/M41NUL/output/github-contribution-grid-snake-neutral.svg" />
 </p>
 
-## Connect
+## Contact
 
 <p align="center">
-  <a href="https://mainulssandbox.vercel.app"><img alt="Website" src="assets/cards/connect-website.svg" /></a> <a href="https://t.me/mdmainulislaminfo"><img alt="Telegram" src="assets/cards/connect-telegram.svg" /></a> <a href="https://wa.me/8801308850528"><img alt="WhatsApp" src="assets/cards/connect-whatsapp.svg" /></a> <a href="https://www.facebook.com/MainulsSandbox"><img alt="Facebook" src="assets/cards/connect-facebook.svg" /></a> <a href="https://x.com/MainulsSandbox"><img alt="X" src="assets/cards/connect-x.svg" /></a> <a href="https://www.instagram.com/_whos_mainul"><img alt="Instagram" src="assets/cards/connect-instagram.svg" /></a> <a href="https://www.tiktok.com/@_whos_mainul"><img alt="TikTok" src="assets/cards/connect-tiktok.svg" /></a> <a href="https://github.com/M41NUL"><img alt="GitHub" src="assets/cards/connect-github.svg" /></a> <a href="mailto:githubmainul@gmail.com"><img alt="Gmail" src="assets/cards/connect-gmail.svg" /></a>
+  <a href="https://mainulssandbox.vercel.app"><img alt="Website" src="assets/cards/connect-website.svg" /></a> <a href="https://t.me/mdmainulislaminfo"><img alt="Telegram" src="assets/cards/connect-telegram.svg" /></a> <a href="https://wa.me/8801308850528"><img alt="WhatsApp" src="assets/cards/connect-whatsapp.svg" /></a><br>
+  <a href="https://www.facebook.com/MainulsSandbox"><img alt="Facebook" src="assets/cards/connect-facebook.svg" /></a> <a href="https://x.com/MainulsSandbox"><img alt="X" src="assets/cards/connect-x.svg" /></a> <a href="https://www.instagram.com/_whos_mainul"><img alt="Instagram" src="assets/cards/connect-instagram.svg" /></a><br>
+  <a href="https://www.tiktok.com/@_whos_mainul"><img alt="TikTok" src="assets/cards/connect-tiktok.svg" /></a> <a href="https://github.com/M41NUL"><img alt="GitHub" src="assets/cards/connect-github.svg" /></a> <a href="mailto:githubmainul@gmail.com"><img alt="Gmail" src="assets/cards/connect-gmail.svg" /></a>
 </p>
 
 ---

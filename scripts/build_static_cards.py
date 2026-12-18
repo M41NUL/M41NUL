@@ -226,12 +226,15 @@ def save(name, title, parts, w, h):
 
 
 def connect_chip(label, icon, color):
+    # Fixed-size pills so every row lines up (3 per row fits phone and PC)
     h = 30
-    w = int(len(label) * 7.9) + 50
+    w = 100
+    content = 16 + 7 + len(label) * 6.9
+    x0 = round((w - content) / 2, 1)
     parts = [
         f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="15" fill="{CHIP_BG}" stroke="{BORDER}"/>',
-        icon_el(icon, 12, 7, 16, color),
-        f'<text x="35" y="20" font-size="13" fill="{TEXT}">{esc(label)}</text>',
+        icon_el(icon, x0, 7, 16, color),
+        f'<text x="{x0 + 23}" y="20" font-size="12" fill="{TEXT}">{esc(label)}</text>',
     ]
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="{FONT}">\n'
             f'<title>{esc(label)}</title>\n' + "\n".join(parts) + "\n</svg>\n")
