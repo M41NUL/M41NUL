@@ -3,12 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=M41NUL&label=Profile%20Views&color=111111&labelColor=555555&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=M41NUL&label=Views&color=111111&labelColor=555555&style=flat-square" alt="Views" />
   <a href="https://github.com/M41NUL?tab=followers"><img src="https://img.shields.io/github/followers/M41NUL?label=Followers&style=flat-square&color=111111&labelColor=555555" alt="Followers" /></a>
   <!--START_SECTION:repocount-->
-<a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repositories-102-111111?style=flat-square&labelColor=555555" alt="Repositories" /></a>
-  <a href="https://github.com/M41NUL?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Stars-557-111111?style=flat-square&labelColor=555555" alt="Stars" /></a>
-<!--END_SECTION:repocount-->
+  <a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repos-0-111111?style=flat-square&labelColor=555555" alt="Public Repositories" /></a>
+  <!--END_SECTION:repocount-->
 </p>
 
 <p align="center">
@@ -24,21 +23,48 @@ Hi, I'm **Mainul**, an independent developer from Bangladesh. I build Android ap
 
 I like turning small ideas into fast, simple tools that people actually use, and I'm always open to working on open source projects together.
 
-<p align="center">
-  <img alt="Profile: Name Md. Mainul Islam; Location Bangladesh; Role Independent developer, Android and Python; Open to Open source and freelance projects" src="assets/cards/profile.svg" width="360" />
-  <img alt="Work: Focus: Android apps with Kotlin and Jetpack Compose, Python automation and Telegram bots, Web tools and REST APIs; Built with: Termux and Linux, Deployed on Vercel, Render and Cloudflare" src="assets/cards/work.svg" width="360" />
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/profile-dark.svg">
+    <img alt="Profile: Name Md. Mainul Islam; Location Bangladesh; Role Independent developer, Android and Python; Open to Open source and freelance projects" src="assets/cards/profile-light.svg" width="360" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/work-dark.svg">
+    <img alt="Work: Focus: Android apps with Kotlin and Jetpack Compose, Python automation and Telegram bots, Web tools and REST APIs; Built with: Termux and Linux, Deployed on Vercel, Render and Cloudflare" src="assets/cards/work-light.svg" width="360" />
+  </picture>
 </p>
 
 ## Tech Stack
 
-<p align="center">
-  <img alt="Languages: Python, Kotlin, JavaScript, TypeScript, HTML5, CSS3, Bash, Java, PHP, C++, C, Go, Rust, Dart, Lua, Ruby" src="assets/cards/stack-languages.svg" width="724" />
-  <img alt="Cloud and Hosting: Vercel, Render, Cloudflare, Netlify, Railway, Fly.io, Koyeb, Firebase Hosting, Hugging Face, DigitalOcean, Replit, Google Cloud, Vultr" src="assets/cards/stack-cloud.svg" width="724" />
-  <img alt="Mobile Development: Android, Kotlin, Jetpack Compose, Material 3, Android Studio, Gradle, Room, Retrofit, Coroutines, Firebase, WebView, Flutter, Expo, Google Play, Capacitor" src="assets/cards/stack-mobile.svg" width="724" />
-  <img alt="Backend: Node.js, Express, Flask, FastAPI, REST APIs, Socket.IO, JWT, Webhooks, Serverless" src="assets/cards/stack-backend.svg" width="724" />
-  <img alt="Bots and Automation: Automation Bots, Telegram Bots, WhatsApp Bots, Facebook Bots, Instagram Bots, Discord Bots, Game Bots" src="assets/cards/stack-bots.svg" width="724" />
-  <img alt="Database: MongoDB, Firebase, SQLite, Supabase, PostgreSQL, MySQL, MariaDB, Redis, Upstash, Turso, Appwrite, PocketBase, Prisma, Elasticsearch, Neo4j, CockroachDB" src="assets/cards/stack-database.svg" width="724" />
-  <img alt="Tools: Git, GitHub, Linux, Termux, VS Code, npm, Postman, Docker, Vim, curl, ADB, Nginx, Termius, Figma, Wireshark, ngrok" src="assets/cards/stack-tools.svg" width="724" />
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-languages-dark.svg">
+    <img alt="Languages: Python, Kotlin, JavaScript, TypeScript, HTML5, CSS3, Bash, Java, PHP, C++, C, Go, Rust, Dart, Lua, Ruby" src="assets/cards/stack-languages-light.svg" width="724" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-cloud-dark.svg">
+    <img alt="Cloud and Hosting: Vercel, Render, Cloudflare, Netlify, Railway, Fly.io, Koyeb, Firebase Hosting, Hugging Face, DigitalOcean, Replit, Google Cloud, Vultr" src="assets/cards/stack-cloud-light.svg" width="724" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-mobile-dark.svg">
+    <img alt="Mobile Development: Android, Kotlin, Jetpack Compose, Material 3, Android Studio, Gradle, Room, Retrofit, Coroutines, Firebase, WebView, Flutter, Expo, Google Play, Capacitor" src="assets/cards/stack-mobile-light.svg" width="724" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-backend-dark.svg">
+    <img alt="Backend: Node.js, Express, Flask, FastAPI, REST APIs, Socket.IO, JWT, Webhooks, Serverless" src="assets/cards/stack-backend-light.svg" width="724" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-bots-dark.svg">
+    <img alt="Bots and Automation: Automation Bots, Telegram Bots, WhatsApp Bots, Facebook Bots, Instagram Bots, Discord Bots, Game Bots" src="assets/cards/stack-bots-light.svg" width="724" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-database-dark.svg">
+    <img alt="Database: MongoDB, Firebase, SQLite, Supabase, PostgreSQL, MySQL, MariaDB, Redis, Upstash, Turso, Appwrite, PocketBase, Prisma, Elasticsearch, Neo4j, CockroachDB" src="assets/cards/stack-database-light.svg" width="724" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-tools-dark.svg">
+    <img alt="Tools: Git, GitHub, Linux, Termux, VS Code, npm, Postman, Docker, Vim, curl, ADB, Nginx, Termius, Figma, Wireshark, ngrok" src="assets/cards/stack-tools-light.svg" width="724" />
+  </picture>
 </p>
 
 ## GitHub Analytics
@@ -49,46 +75,34 @@ I like turning small ideas into fast, simple tools that people actually use, and
 </p>
 
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=M41NUL&hide_border=true&background=0D1117&stroke=30363D&ring=E11D2E&fire=E11D2E&currStreakNum=F0F0F0&sideNums=F0F0F0&currStreakLabel=F0F0F0&sideLabels=A0A0A0&dates=8A8A8A" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=M41NUL&hide_border=true&background=0D1117&stroke=30363D&ring=E11D2E&fire=E11D2E&currStreakNum=F0F0F0&sideNums=F0F0F0&currStreakLabel=F0F0F0&sideLabels=A0A0A0&dates=8A8A8A">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=M41NUL&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=E11D2E&fire=E11D2E&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=1F2328&sideLabels=59636E&dates=656D76" />
+  </picture>
 </p>
 
 ## Pinned Projects
 
 <!--START_SECTION:projects-->
-<p align="center">
-<a href="https://github.com/M41NUL/termux-theme-changer"><img alt="termux-theme-changer" src="assets/generated/card-termux-theme-changer-81ae5c28.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/CONTROL-PANEL"><img alt="CONTROL-PANEL" src="assets/generated/card-CONTROL-PANEL-e553973a.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-73fe6ac1.svg" width="360" /></a>
-</p>
 <!--END_SECTION:projects-->
 
 ## Latest Releases
 
 <!--START_SECTION:releases-->
-<p align="center">
-<a href="https://github.com/M41NUL/MusicStudio/releases/tag/v1.0.2"><img alt="MusicStudio v1.0.2" src="assets/generated/rel-MusicStudio-v1.0.2-e06b97e1.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/NetMonitor/releases/tag/v1.0.0"><img alt="NetMonitor v1.0.0" src="assets/generated/rel-NetMonitor-v1.0.0-f2e55431.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/termux-theme-changer/releases/tag/V2.0.0"><img alt="termux-theme-changer V2.0.0" src="assets/generated/rel-termux-theme-changer-V2.0.0-49ef7e54.svg" width="360" /></a>
-</p>
 <!--END_SECTION:releases-->
 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-<p align="center">
-<a href="https://github.com/M41NUL/MusicStudio/commit/4da8c2bacd827f5757960f38b6a176f739140f61"><img alt="Update index.html" src="assets/generated/act-MusicStudio-2026-12-14-5c00cc1a.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio/commit/000fdf70269980132384d17bbc8c5ee1a00b1928"><img alt="Update index.html" src="assets/generated/act-MusicStudio-2026-12-11-ffc2b0df.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio/commit/93220ce7a6ac264870f661cacbeddcd63511f1db"><img alt="Update releases.js" src="assets/generated/act-MusicStudio-2026-12-11-8189e574.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/Sora/commit/dc1449a06ba46e3b09c7be9d3b522338ed76b034"><img alt="Upload via GIT PUSH" src="assets/generated/act-Sora-2026-12-08-e32c1d63.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/Sora/commit/9d684e7154641b417501e8fd2674a483131ea77e"><img alt="Initial commit" src="assets/generated/act-Sora-2026-12-08-c6fff488.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/musicstudio-legal/commit/8eda53b314f3d2ca744213db5846d425705d7a25"><img alt="Upload via GIT PUSH" src="assets/generated/act-musicstudio-legal-2026-12-05-c05f8953.svg" width="360" /></a>
-</p>
 <!--END_SECTION:activity-->
 
 ## Contribution Activity
 
 <p align="center">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/M41NUL/M41NUL/output/github-contribution-grid-snake-dark.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M41NUL/M41NUL/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/M41NUL/M41NUL/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ## Connect
