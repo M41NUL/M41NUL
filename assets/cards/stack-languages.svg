@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="108" viewBox="0 0 360 108" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Languages</title>
+<defs><clipPath id="c"><rect x="0.5" y="0.5" width="359" height="107" rx="8"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="359" height="107" rx="8" fill="#0D1117" stroke="#30363D"/>
+<rect x="0" y="0" width="3" height="108" fill="#E11D2E" clip-path="url(#c)"/>
+<text x="20" y="27" font-size="15" font-weight="600" fill="#F0F0F0">Languages</text>
+<rect x="20" y="40" width="63" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="31" cy="51" r="4" fill="#3776AB"/>
+<text x="40" y="55" font-size="12" fill="#C9D1D9">Python</text>
+<rect x="89" y="40" width="63" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="100" cy="51" r="4" fill="#7F52FF"/>
+<text x="109" y="55" font-size="12" fill="#C9D1D9">Kotlin</text>
+<rect x="158" y="40" width="90" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="169" cy="51" r="4" fill="#F7DF1E"/>
+<text x="178" y="55" font-size="12" fill="#C9D1D9">JavaScript</text>
+<rect x="254" y="40" width="57" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="265" cy="51" r="4" fill="#E34F26"/>
+<text x="274" y="55" font-size="12" fill="#C9D1D9">HTML5</text>
+<rect x="20" y="70" width="50" height="22" rx="11" fill="#161B22" stroke="#30363D"/>
+<circle cx="31" cy="81" r="4" fill="#4EAA25"/>
+<text x="40" y="85" font-size="12" fill="#C9D1D9">Bash</text>
+</svg>
