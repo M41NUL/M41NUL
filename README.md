@@ -49,19 +49,11 @@ I am Md. Mainul Islam, an independent developer from Bangladesh. I build Android
 ## Latest Projects
 
 <!--START_SECTION:projects-->
-| Project | Description | Language | Stars |
-|:--|:--|:--|:--:|
-| [**MusicStudio**](https://github.com/M41NUL/MusicStudio) | 🎧 Music Studio: a beautiful, lightning-fast Android music player. Offline library + online streaming, in one dark, minimal app. | HTML | 4 |
-| [**Sora**](https://github.com/M41NUL/Sora) | Sora Browser Open Source Code. | Kotlin | 0 |
-| [**musicstudio-legal**](https://github.com/M41NUL/musicstudio-legal) |  | HTML | 0 |
-| [**CONTROL-PANEL**](https://github.com/M41NUL/CONTROL-PANEL) | MAINUL TCP CONTROLLER - Free Fire Bot Control Panel | HTML | 23 |
-| [**NetMonitor**](https://github.com/M41NUL/NetMonitor) | NetMonitor Android App - Open Source Project | Kotlin | 1 |
 <!--END_SECTION:projects-->
 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-_No recent public activity._
 <!--END_SECTION:activity-->
 
 ## Contribution Activity

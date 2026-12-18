@@ -26,7 +26,7 @@ jobs:
         env:
           GITHUB_USER: M41NUL
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MAX_REPOS: "5"
+          MAX_REPOS: "6"
           MAX_ACTIVITY: "5"
         run: python scripts/update_readme.py
 
@@ -34,6 +34,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add -A README.md assets/generated
           git diff --staged --quiet || git commit -m "chore: auto-update README"
           git push
