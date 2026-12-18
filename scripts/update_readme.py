@@ -244,6 +244,11 @@ def releases_block(repos):
     )
 
 
+def badge(label, value, href):
+    src = f"https://img.shields.io/badge/{label}-{value}-111111?style=flat-square&labelColor=555555"
+    return f'<a href="{href}"><img src="{src}" alt="{label}" /></a>'
+
+
 def repo_badge(repos):
     count = len(repos)
     if not PAT:
@@ -251,10 +256,11 @@ def repo_badge(repos):
             count = api(f"/users/{USER}")["public_repos"]
         except Exception:
             pass
-    src = f"https://img.shields.io/badge/Repositories-{count}-111111?style=flat-square&labelColor=555555"
+    stars = sum(r["stargazers_count"] for r in repos if r["owner"]["login"].lower() == USER.lower())
     return (
-        f'<a href="https://github.com/{USER}?tab=repositories">'
-        f'<img src="{src}" alt="Public Repositories" /></a>'
+        badge("Repositories", count, f"https://github.com/{USER}?tab=repositories")
+        + "\n  "
+        + badge("Stars", stars, f"https://github.com/{USER}?tab=repositories&sort=stargazers")
     )
 
 
