@@ -6,8 +6,8 @@
   <img src="https://komarev.com/ghpvc/?username=M41NUL&label=Profile%20Views&color=111111&labelColor=555555&style=flat-square" alt="Profile Views" />
   <a href="https://github.com/M41NUL?tab=followers"><img src="https://img.shields.io/github/followers/M41NUL?label=Followers&style=flat-square&color=111111&labelColor=555555" alt="Followers" /></a>
   <!--START_SECTION:repocount-->
-  <a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0-111111?style=flat-square&labelColor=555555" alt="Public Repositories" /></a>
-  <!--END_SECTION:repocount-->
+<a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repositories-102-111111?style=flat-square&labelColor=555555" alt="Public Repositories" /></a>
+<!--END_SECTION:repocount-->
 </p>
 
 ---
@@ -50,11 +50,24 @@ I am Md. Mainul Islam, an independent developer from Bangladesh. I build Android
 ## Pinned Projects
 
 <!--START_SECTION:projects-->
+<p align="center">
+<a href="https://github.com/M41NUL/termux-theme-changer"><img alt="termux-theme-changer" src="assets/generated/card-termux-theme-changer-81ae5c28.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/CONTROL-PANEL"><img alt="CONTROL-PANEL" src="assets/generated/card-CONTROL-PANEL-e553973a.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-73fe6ac1.svg" width="360" /></a>
+</p>
 <!--END_SECTION:projects-->
 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+<p align="center">
+<a href="https://github.com/M41NUL/MusicStudio/commit/4da8c2bacd827f5757960f38b6a176f739140f61"><img alt="Update index.html" src="assets/generated/act-MusicStudio-2026-12-14-5c00cc1a.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/MusicStudio/commit/000fdf70269980132384d17bbc8c5ee1a00b1928"><img alt="Update index.html" src="assets/generated/act-MusicStudio-2026-12-11-ffc2b0df.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/MusicStudio/commit/93220ce7a6ac264870f661cacbeddcd63511f1db"><img alt="Update releases.js" src="assets/generated/act-MusicStudio-2026-12-11-8189e574.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/Sora/commit/dc1449a06ba46e3b09c7be9d3b522338ed76b034"><img alt="Upload via GIT PUSH" src="assets/generated/act-Sora-2026-12-08-e32c1d63.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/Sora/commit/9d684e7154641b417501e8fd2674a483131ea77e"><img alt="Initial commit" src="assets/generated/act-Sora-2026-12-08-c6fff488.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/musicstudio-legal/commit/8eda53b314f3d2ca744213db5846d425705d7a25"><img alt="Upload via GIT PUSH" src="assets/generated/act-musicstudio-legal-2026-12-05-c05f8953.svg" width="360" /></a>
+</p>
 <!--END_SECTION:activity-->
 
 ## Contribution Activity
