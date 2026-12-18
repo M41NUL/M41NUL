@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="60" viewBox="0 0 360 60" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><clipPath id="c"><rect x="0.5" y="0.5" width="359" height="59" rx="8"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="359" height="59" rx="8" fill="none" stroke="rgba(139,148,158,0.45)"/>
+<rect x="0" y="0" width="3" height="60" fill="#E11D2E" clip-path="url(#c)"/>
+<text x="20" y="26" font-size="13" font-weight="600" fill="#7D8590">Update releases.js</text>
+<text x="20" y="46" font-size="11" fill="#6E7781">MusicStudio · Dec 11</text>
+</svg>
