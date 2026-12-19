@@ -7,7 +7,7 @@
   <a href="https://github.com/M41NUL?tab=followers"><img src="https://img.shields.io/github/followers/M41NUL?label=Followers&style=flat-square&color=111111&labelColor=555555" alt="Followers" /></a>
   <!--START_SECTION:repocount-->
 <a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repos-102-111111?style=flat-square&labelColor=555555" alt="Repos" /></a>
-  <a href="https://github.com/M41NUL?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Stars-557-111111?style=flat-square&labelColor=555555" alt="Stars" /></a>
+  <a href="https://github.com/M41NUL?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Stars-558-111111?style=flat-square&labelColor=555555" alt="Stars" /></a>
 <!--END_SECTION:repocount-->
 </p>
 
@@ -57,7 +57,7 @@ I like turning small ideas into fast, simple tools that people actually use, and
 <!--START_SECTION:projects-->
 <p align="left">
 <a href="https://github.com/M41NUL/termux-theme-changer"><img alt="termux-theme-changer" src="assets/generated/card-termux-theme-changer-31aca87b.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-5a41132c.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-a67e19ae.svg" width="360" /></a>
 <a href="https://github.com/M41NUL/all-media-downloader"><img alt="all-media-downloader" src="assets/generated/card-all-media-downloader-9cfc1517.svg" width="360" /></a>
 <a href="https://github.com/M41NUL/ApkCloud-"><img alt="ApkCloud-" src="assets/generated/card-ApkCloud--6cd162ce.svg" width="360" /></a>
 </p>
