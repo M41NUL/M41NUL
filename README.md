@@ -57,8 +57,9 @@ I like turning small ideas into fast, simple tools that people actually use, and
 <!--START_SECTION:projects-->
 <p align="left">
 <a href="https://github.com/M41NUL/termux-theme-changer"><img alt="termux-theme-changer" src="assets/generated/card-termux-theme-changer-31aca87b.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/CONTROL-PANEL"><img alt="CONTROL-PANEL" src="assets/generated/card-CONTROL-PANEL-dda4033b.svg" width="360" /></a>
 <a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-5a41132c.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/all-media-downloader"><img alt="all-media-downloader" src="assets/generated/card-all-media-downloader-9cfc1517.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/ApkCloud-"><img alt="ApkCloud-" src="assets/generated/card-ApkCloud--6cd162ce.svg" width="360" /></a>
 </p>
 <!--END_SECTION:projects-->
 
