@@ -7,7 +7,7 @@
   <a href="https://github.com/M41NUL?tab=followers"><img src="https://img.shields.io/github/followers/M41NUL?label=Followers&style=flat-square&color=111111&labelColor=555555" alt="Followers" /></a>
   <!--START_SECTION:repocount-->
 <a href="https://github.com/M41NUL?tab=repositories"><img src="https://img.shields.io/badge/Repos-102-111111?style=flat-square&labelColor=555555" alt="Repos" /></a>
-  <a href="https://github.com/M41NUL?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Stars-560-111111?style=flat-square&labelColor=555555" alt="Stars" /></a>
+  <a href="https://github.com/M41NUL?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Stars-561-111111?style=flat-square&labelColor=555555" alt="Stars" /></a>
 <!--END_SECTION:repocount-->
 </p>
 
