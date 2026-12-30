@@ -57,7 +57,7 @@ I like turning small ideas into fast, simple tools that people actually use, and
 <!--START_SECTION:projects-->
 <p align="left">
 <a href="https://github.com/M41NUL/termux-theme-changer"><img alt="termux-theme-changer" src="assets/generated/card-termux-theme-changer-31aca87b.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-c1e309f9.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/MusicStudio"><img alt="MusicStudio" src="assets/generated/card-MusicStudio-1cb0dd76.svg" width="360" /></a>
 <a href="https://github.com/M41NUL/all-media-downloader"><img alt="all-media-downloader" src="assets/generated/card-all-media-downloader-9cfc1517.svg" width="360" /></a>
 <a href="https://github.com/M41NUL/ApkCloud-"><img alt="ApkCloud-" src="assets/generated/card-ApkCloud--6cd162ce.svg" width="360" /></a>
 </p>
@@ -77,9 +77,9 @@ I like turning small ideas into fast, simple tools that people actually use, and
 
 <!--START_SECTION:activity-->
 <p align="left">
-<a href="https://github.com/M41NUL/MusicStudio/commit/884727768ab5fa12f4217059133e7870aaf5c7d0"><img alt="Delete MusicStudio-main" src="assets/generated/act-MusicStudio-2026-12-28-dc2bc6c6.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio/commit/09bf7b25c61259d98d91aa467c5577d7cb4b86d6"><img alt="Upload via GIT PUSH" src="assets/generated/act-MusicStudio-2026-12-28-0e52a716.svg" width="360" /></a>
-<a href="https://github.com/M41NUL/MusicStudio/commit/2ae8b2ce7ee0a158d2611e184fc0b7284e512de5"><img alt="Upload via GIT PUSH" src="assets/generated/act-MusicStudio-2026-12-28-0e52a716.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/MusicStudio/commit/1a2be706e3f8ee253a09443cedf48bdf6614a26d"><img alt="Delete folder MusicStudio-main" src="assets/generated/act-MusicStudio-2026-12-30-877f42c2.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/MusicStudio/commit/de59e4351286adbaddb427f8d6992f2e1a2d4e6f"><img alt="Upload via GIT PUSH" src="assets/generated/act-MusicStudio-2026-12-30-9ec2e246.svg" width="360" /></a>
+<a href="https://github.com/M41NUL/MusicStudio/commit/4a72a509d747c1ae4c2bd2ae8262ad5c098edd01"><img alt="Upload via GIT PUSH" src="assets/generated/act-MusicStudio-2026-12-30-9ec2e246.svg" width="360" /></a>
 <a href="https://github.com/M41NUL/Sora/commit/dc1449a06ba46e3b09c7be9d3b522338ed76b034"><img alt="Upload via GIT PUSH" src="assets/generated/act-Sora-2026-12-08-f7dd7721.svg" width="360" /></a>
 <a href="https://github.com/M41NUL/Sora/commit/9d684e7154641b417501e8fd2674a483131ea77e"><img alt="Initial commit" src="assets/generated/act-Sora-2026-12-08-839f9a18.svg" width="360" /></a>
 <a href="https://github.com/M41NUL/musicstudio-legal/commit/8eda53b314f3d2ca744213db5846d425705d7a25"><img alt="Upload via GIT PUSH" src="assets/generated/act-musicstudio-legal-2026-12-05-fac63fa3.svg" width="360" /></a>
